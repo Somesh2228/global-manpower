@@ -1,0 +1,26 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor / IDE settings
+.vscode/
+.idea/
+*.log
+
+# Temporary files
+*.tmp
+*.swp
+
+# Node / backend (if added later)
+node_modules/
+package-lock.json
+
+# Environment variables
+.env
+
+# Build folders
+dist/
+build/
+
+# Cache
+.cache/
